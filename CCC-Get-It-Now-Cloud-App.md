@@ -5,16 +5,28 @@ To use the CCC Get It Now Add-on in Rapido, you must first sign an agreement wit
 ## Setting-Up the CCC Get It Now Add-on
 To implement the CCC Get It Now Add-on, access your Cloud Apps and select the Get It Now Add-on and click the Settings button.
 
+<img width="212" alt="ccc1" src="https://user-images.githubusercontent.com/45852490/210794645-4ab92c54-fa1b-4ffe-8301-3d64dc8033bb.png">
+
 In the Settings screen, fill-in your institution’s parameters that were provided to you by CCC and click Save. If you don’t have your institution’s parameters, please email [getitnowsupport@copyright.com](mailto:getitnowsupport@copyright.com). Once you’ve correctly added and saved the parameters, your CCC Get It Now Add-on is ready to be used. Be sure to “pin” the Get It Now Add-on to make it easier to find in your list of Cloud Apps.
+
+![ccc2](https://user-images.githubusercontent.com/45852490/210794814-d760e551-065a-4fd9-994b-a9f4f5c765fa.png)
 
 ## Using the CCC Get It Now Add-on
 In the Rapido Borrowing task list, select the CCC Get It Now Add-on on the right side of your screen under Cloud App Center. Rapido will automatically check the items in your task list to determine which ones are available for purchase via Get It Now. 
 
+![ccc3](https://user-images.githubusercontent.com/45852490/210795103-2cd838f7-526b-4e89-bb82-8d47bfe531f6.png)
+
 Articles available for purchase from Get It Now will have a Request PDF button that shows the price. Note: The price displayed is the final cost. No other fees will be added unless your institution is required to pay a tax. Click the Request PDF button to purchase the article. 
+
+![ccc4](https://user-images.githubusercontent.com/45852490/210795229-775a7454-1081-49d2-9651-1cc0d17b0420.png)
 
 After clicking the Request PDF button, this message will appear: “The request was successfully submitted”. CCC is now processing your request. 
 
+![ccc5](https://user-images.githubusercontent.com/45852490/210795320-6de861d6-b15c-4d5a-9e0c-88c48857cf4e.png)
+
 In the task list, a “Request sent to partner” message will be displayed along with the Get It Now order number.  CCC will send an email with a link to the article PDF to the ILL Email Address specified in the Get It Now Add-on Settings page. If you do not receive the article fulfillment email, please email  [getitnowsupport@copyright.com](mailto:getitnowsupport@copyright.com). Note: Normal delivery time is under two hours though some articles may take longer.
+
+![ccc6](https://user-images.githubusercontent.com/45852490/210795423-d7945c5b-c31d-44b0-ba3b-3e535517bea4.png)
 
 ## Get It Now Terms of Use
 All articles purchased via CCC Get It Now are subject to the following terms of use: 
